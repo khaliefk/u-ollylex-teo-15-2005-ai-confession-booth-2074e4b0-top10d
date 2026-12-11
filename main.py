@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# AI Confession Booth top10d candidate, kit-check fix pass.
 """Confession booth entry writer (top10d).
 
 Scores eleven candidate confessions on the judge brief's five
